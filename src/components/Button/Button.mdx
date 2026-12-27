@@ -1,0 +1,14 @@
+import { Meta, Markdown, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as ButtonStories from './Button.stories';
+import doc from '../../../docs/button.md?raw';
+
+<Meta of={ButtonStories} />
+
+<Markdown>{doc}</Markdown>
+
+## Playground
+
+<Primary />
+<Controls />
+
+<Stories includePrimary={false} title="Examples" />

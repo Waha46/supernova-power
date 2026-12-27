@@ -1,0 +1,14 @@
+import { Meta, Markdown, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as TagStories from './Tag.stories';
+import doc from '../../../docs/tag.md?raw';
+
+<Meta of={TagStories} />
+
+<Markdown>{doc}</Markdown>
+
+## Playground
+
+<Primary />
+<Controls />
+
+<Stories includePrimary={false} title="Examples" />

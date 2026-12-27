@@ -1,0 +1,39 @@
+import { Meta, ColorPalette, ColorItem } from '@storybook/addon-docs/blocks';
+import tokens from '../tokens/tokens.json';
+
+export const resolve = (value) =>
+  value.startsWith('{') ? value.slice(1, -1).split('.').reduce((node, key) => node[key], tokens).$value : value;
+
+<Meta title="Foundations" />
+
+# Foundations
+
+Groups the tokens shared by Figma and code. A token named `color/text/primary` in Figma is `--color-text-primary` in CSS.
+
+## Color
+
+<ColorPalette>
+  {Object.entries(tokens.color).flatMap(([group, items]) =>
+    Object.entries(items).map(([name, token]) => (
+      <ColorItem key={group + name} title={`--color-${group}-${name}`} subtitle={token.$description} colors={[resolve(token.$value)]} />
+    )),
+  )}
+</ColorPalette>
+
+## Spacing
+
+<table>
+  <thead><tr><th>Name</th><th>Value</th></tr></thead>
+  <tbody>
+    {Object.entries(tokens.spacing).map(([name, token]) => <tr key={name}><td>spacing-{name}</td><td>{token.$value}</td></tr>)}
+  </tbody>
+</table>
+
+## Radius
+
+<table>
+  <thead><tr><th>Name</th><th>Value</th><th>Usage</th></tr></thead>
+  <tbody>
+    {Object.entries(tokens.radius).map(([name, token]) => <tr key={name}><td>radius-{name}</td><td>{token.$value}</td><td>{token.$description}</td></tr>)}
+  </tbody>
+</table>

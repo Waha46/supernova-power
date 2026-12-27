@@ -1,0 +1,14 @@
+import { Meta, Markdown, Primary, Controls, Stories } from '@storybook/addon-docs/blocks';
+import * as AccordionStories from './Accordion.stories';
+import doc from '../../../docs/accordion.md?raw';
+
+<Meta of={AccordionStories} />
+
+<Markdown>{doc}</Markdown>
+
+## Playground
+
+<Primary />
+<Controls />
+
+<Stories includePrimary={false} title="Examples" />

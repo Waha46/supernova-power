@@ -1,0 +1,54 @@
+.sp-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  border-radius: var(--radius-100);
+  background: transparent;
+  color: var(--color-text-action);
+  font-family: Nunito, sans-serif;
+  font-weight: 700;
+  cursor: pointer;
+}
+.sp-button:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+.sp-button:disabled {
+  color: var(--color-text-disabled);
+  cursor: not-allowed;
+}
+
+.sp-button--m {
+  padding: var(--spacing-04) var(--spacing-06);
+  font-size: 16px;
+  line-height: 24px;
+}
+.sp-button--s {
+  padding: var(--spacing-03) var(--spacing-05);
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.sp-button--primary {
+  background: var(--color-background-action);
+  color: var(--color-text-inverse);
+}
+.sp-button--primary:hover:not(:disabled) {
+  background: var(--color-background-action-hover);
+}
+.sp-button--primary:disabled {
+  background: var(--color-background-disabled);
+}
+
+.sp-button--secondary {
+  background: var(--color-background-surface);
+  box-shadow: inset 0 0 0 1px var(--color-border-action);
+}
+.sp-button--secondary:disabled {
+  box-shadow: inset 0 0 0 1px var(--color-border-disabled);
+}
+.sp-button--secondary:hover:not(:disabled),
+.sp-button--ghost:hover:not(:disabled) {
+  background: var(--color-background-subtle);
+}

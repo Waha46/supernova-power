@@ -1,0 +1,26 @@
+.sp-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--spacing-01) var(--spacing-02);
+  border-radius: var(--radius-01);
+  font-family: Nunito, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 20px;
+}
+.sp-tag--neutral {
+  background: var(--color-background-neutral);
+  color: var(--color-text-primary);
+}
+.sp-tag--information {
+  background: var(--color-background-information);
+  color: var(--color-text-information);
+}
+.sp-tag--success {
+  background: var(--color-background-success);
+  color: var(--color-text-success);
+}
+.sp-tag--alert {
+  background: var(--color-background-alert);
+  color: var(--color-text-alert);
+}
